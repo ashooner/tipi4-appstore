@@ -6,7 +6,7 @@
   "dynamic_config": true,
   "port": 8104,
   "tipi_version": 17,
-  "version": "1.2.1",
+  "version": "1.7.2",
   "id": "cwa-downloader",
   "categories": ["books"],
   "description": "On the initial setup screen, enter /calibre as your calibre library location, check box Separate Book Files from Library, then enter /books. \n Default admin login: Username: admin Password: admin123",

@@ -3,7 +3,7 @@
   "services": [
     {
       "name": "cwa-downloader",
-      "image": "ghcr.io/calibrain/shelfmark:v1.2.1",
+      "image": "ghcr.io/calibrain/shelfmark:v1.7.2",
       "isMain": true,
       "internalPort": 8084,
       "environment": [
